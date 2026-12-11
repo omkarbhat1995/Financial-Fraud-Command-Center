@@ -39,7 +39,9 @@ DIVIDE(
 )
 ```
 ## Dashboard View
-<img width="1954" height="1104" alt="image" src="https://github.com/user-attachments/assets/51c5e01f-2c98-48ac-8436-3ff688792fa9" />
+<img width="1954" height="1104" alt="image" src="" />
+[![Watch the Demo](https://github.com/user-attachments/assets/51c5e01f-2c98-48ac-8436-3ff688792fa9)](https://youtu.be/VyTs4AoVZXQ)
+
 
 1. Executive Summary: High-level KPIs detailing total transaction volume versus total fraud value.
 
